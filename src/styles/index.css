@@ -1,0 +1,83 @@
+:root{
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --accent:#2b6cb0;
+  --muted:#555;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Arial,sans-serif;
+  background:var(--bg);
+  color:#111;
+  line-height:1.5;
+}
+
+.app-container{
+  max-width:900px;
+  margin:32px auto;
+  padding:20px;
+}
+
+.header{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.header h1{
+  margin:0;
+  font-size:2rem;
+  color:var(--accent);
+}
+
+.tagline{
+  margin:6px 0 0 0;
+  color:var(--muted);
+  font-weight:500;
+}
+
+.intro{
+  background:var(--card);
+  padding:16px;
+  border-radius:12px;
+  box-shadow:0 6px 14px rgba(20,30,50,0.06);
+  margin-bottom:20px;
+}
+
+.movies-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:16px;
+  margin-bottom:20px;
+}
+
+.movie-card{
+  background:var(--card);
+  padding:14px;
+  border-radius:10px;
+  border-left:4px solid rgba(43,108,176,0.12);
+  box-shadow:0 6px 10px rgba(20,30,50,0.04);
+}
+
+.movie-title{
+  margin:0 0 6px 0;
+  font-size:1.1rem;
+  color:var(--accent);
+}
+
+.movie-genre{ margin:0 0 8px 0; color:var(--muted); font-size:0.95rem;}
+.movie-why{ margin:0; font-size:0.95rem; color:#222; }
+
+.preferences{
+  background:var(--card);
+  padding:14px;
+  border-radius:10px;
+  box-shadow:0 6px 10px rgba(20,30,50,0.04);
+}
+
+.footer{
+  text-align:center;
+  margin-top:16px;
+  color:var(--muted);
+}
